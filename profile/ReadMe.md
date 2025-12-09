@@ -1,4 +1,4 @@
-# About us
+# About Zaibc
 
 Zaibc is an independent research organization exploring foundational structures of reality, cognition, and intelligence.
 
